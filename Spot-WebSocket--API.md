@@ -80,33 +80,7 @@ GET\n
 | Websocket    | 市场行情接口     | market.$symbol.trade.detail  | req      | 请求 Trade detail 数据  | 否           |
 | Websocket    | 市场行情接口     | market.$symbol.trade.detail  | sub      | 订阅 Trade Detail 数据  | 否           |
 
-## C++ API
 
-| **业务类型** | **业务名称**           | **请求接口**           | **响应接口**             | **数据流** |
-| ------------ | ---------------------- | ---------------------- | ------------------------ | ---------- |
-| 登录         | 登录                   | ReqUserLogin           | OnRspUserLogin           | 对话流     |
-| 登录         | 登出                   | ReqUserLogout          | OnRspUserLogout          | 对话流     |
-| 交易         | 报单录入               | ReqOrderInsert         | OnRspOrderInsert         | 对话流     |
-| 交易         | 报单操作               | ReqOrderAction         | OnRspOrderAction         | 对话流     |
-| 私有回报     | 成交回报               | N/A                    | OnRtnTrade               | 私有流     |
-| 私有回报     | 报单回报               | N/A                    | OnRtnOrder               | 私有流     |
-| 私有回报     | 会员资金通知           | N/A                    | OnRtnTradingAccount      | 私有流     |
-| 私有回报     | 报单录入错误回报       | N/A                    | OnErrRtnOrderInsert      | 私有流     |
-| 私有回报     | 报单操作错误回报       | N/A                    | OnErrRtnOrderAction      | 私有流     |
-| 公共通知     | 交易状态通知           | N/A                    | OnRtnInstrumentStatus    | 公共流     |
-| 公共通知     | 增加交易对通知         | N/A                    | OnRtnInsInstrument       | 公共流     |
-| 公共通知     | 删除交易对通知         | N/A                    | OnRtnDelInstrument       | 公共流     |
-| 查询         | 会员资金查询请求       | ReqQryTradingAccount   | OnRspQryTradingAccount   | 查询流     |
-| 查询         | 报单查询请求           | ReqQryOrder            | OnRspQryOrder            | 查询流     |
-| 查询         | 成交单查询请求         | ReqQryTrade            | OnRspQryTrade            | 查询流     |
-| 查询         | 会员客户查询请求       | ReqQryClient           | OnRspQryClient           | 查询流     |
-| 查询         | 交易对查询请求         | ReqQryInstrument       | OnRspQryInstrument       | 查询流     |
-| 查询         | 交易对交易状态查询请求 | ReqQryInstrumentStatus | OnRspQryInstrumentStatus | 查询流     |
-| 查询         | 普通行情查询请求       | ReqQryMarketData       | OnRspQryMarketData       | 查询流     |
-| 查询         | 客户手续费查询         | ReqQryPartClientFee    | OnRspQryPartClientFee    | 查询流     |
-| 行情         | 主题查询               | ReqQryTopic            | OnRspQryTopic            | 查询流     |
-| 行情         | 订阅主题               | ReqSubscribeTopic      | OnRspSubscribeTopic      | 对话流     |
-| 行情         | 深度行情通知           | N/A                    | OnRtnDepthMarketData     | 私有流     |
 
 ## 订阅 KLine 数据 market.$symbol.kline.$period
 
